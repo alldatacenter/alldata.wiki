@@ -4,23 +4,21 @@
 ## 社区建设 && 社区捐赠
 
 > 目前正在建设团队，将大力投入发展AllData项目，欢迎大家踊跃参与建设与讨论！
-> 
+>
 > 由于近期购买服务器需要，希望能得到社区的成员捐赠支持
-> 
-> 捐赠方式：扫码支付作者10-100元，然后添加作者个人微信AllDataDC，邀请您进入内部研发微信群以及社区讨论微信群
-> 
-> 1、您会获得面对面与作者1对1咨询宝贵机会，将有30分钟咨询
-> 
-> 2、您会获得收益，作者会分享Github 1000 Stars+ 从0到1建设开源大数据平台经验心得
-> 
-> 3、您会获得内部最新总设文档，支付时请备注联系方式，支付后请联系作者微信AllDataDC
-> 
-> 4、您将有机会获得商业版定制的机会，加作者微信好友，可以提供第一手安装部署资料
-> 
-> 5、您将有机会成为AllData极客开发团队成员，获得成就感与价值输出愉悦感
+>
+> 捐赠方式：扫码支付作者50-200元，然后添加作者个人微信AllDataDC，邀请您进入内部研发微信群以及社区讨论微信群
+>
+> 1、您会获得收益，作者会分享从0到1建设Github开源一站式大数据平台AllData社区项目经验心得
+>
+> 2、您会获得内部最新总设文档，支付时请备注联系方式，支付后请联系作者微信AllDataDC
+>
+> 3、您将有机会获得商业版定制的机会，加作者微信好友，可以提供第一手安装部署资料
+>
+> 4、您将有机会成为AllData极客开发团队成员，获得成就感与价值输出愉悦感
 
 
-### [AllData社区服务器捐赠10-100元](https://user-images.githubusercontent.com/20246692/190121827-62c6bd5c-5b6f-449c-8a5f-f90c4fea9c02.jpg)
+### [AllData社区服务器捐赠50-200元](https://user-images.githubusercontent.com/20246692/190121827-62c6bd5c-5b6f-449c-8a5f-f90c4fea9c02.jpg)
 <br/>
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/20246692/190121827-62c6bd5c-5b6f-449c-8a5f-f90c4fea9c02.jpg">
 
@@ -47,13 +45,300 @@
 </p>
 
 ## [中文](https://github.com/AllDataTeam/alldata/blob/master/README_ZH.md) | English
-## [在线体验版](http://112.74.93.144:3000/data-center) | [Documentation](https://github.com/AllDataTeam/alldata/blob/master/README.md) | [Installation](#installation) | [Architecture](#architecture) | [Integration](#integration) | [Community](#community) 
+## [原型体验预览版](https://orgnext.modao.cc/app/HhitGZQTr954c7Ug8XBvAY) | [Documentation](https://github.com/AllDataTeam/alldata/blob/master/README.md) | [Installation](#installation) | [Architecture](#architecture) | [Integration](#integration) | [Community](#community)
 ## [AllData社区项目官方文档](https://alldatateam.github.io/) | [AllData数据中台体验版地址](https://alldatateam.github.io/) | [AllData数据中台前端](https://github.com/AllDataTeam/dataHub)
 
 ## Stargazers over time
 
 [![Stargazers over time](https://starchart.cc/authorwlh/alldata.svg)](https://starchart.cc/authorwlh/alldata)
 
+## [线上ElAdmin预览地址](http://43.138.157.47:8013/dashboard)
+> http://43.138.157.47:8013/dashboard
+> 账号: poc
+> 密码：123456
+
+### ElAdmin预览效果
+> 登录页面
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203520738-28492bac-e484-481b-9338-8314e2fdf5eb.png">
+<br/>
+> 首页 
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203520913-609fdbe0-fcfd-4a0a-8b79-a3f960153435.png">
+<br/>
+> 元数据管理 
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203520997-9ac122bb-f61a-4ea9-becf-efa0b72320ad.png">
+<br/>
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521639-ed23fceb-96ef-49e2-ac49-931978d7dcc0.png">
+<br/>
+
+> 元数据拾取
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521695-8f7469db-fc98-44e2-b82c-de729cd5c9e1.png">
+<br/>
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521746-5d43dcc1-7ed3-4e50-b3b1-8fa767c34b26.png">
+<br/>
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521777-1c0a2635-27a5-42f3-a985-2d68556ed9d0.png">
+<br/>
+
+
+> 应用分析
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521541-3a3186fd-0827-4c4c-bca0-f2761d6f4d67.png">
+<br/>
+ 
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521584-4099710f-b31f-4815-9c7f-e08e0cdc45bf.png">
+<br/>
+
+> 系统菜单管理
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203521695-8f7469db-fc98-44e2-b82c-de729cd5c9e1.png">
+<br/>
+
+> 元数据管理
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204560882-bc7876d5-6c35-4b79-aa39-aa2803f46e8c.png">
+<br/>
+
+> 数据质量
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204560895-d03ec73a-f670-4238-860e-26b708c3f2b7.png">
+<br/>
+
+
+> 数据市场
+<br/> 
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204560915-6c17f056-0956-4a83-94a6-00cd21571af9.png">
+<br/>
+
+
+> 数据标准
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204561067-831d0733-812a-4660-a198-8248eaaf2d8c.png">
+<br/>
+
+> BI报表
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204561081-30169347-8aff-4150-a8c2-f3f3a5a2a20d.png">
+<br/>
+
+> 数据资产
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204561280-3d656a33-9e3a-440e-ab37-93397fe26b04.png">
+<br/>
+
+> 流程编排
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/204561326-002e0e59-e89d-47b4-8648-ca932194937b.png">
+<br/>
+
+## AllData Doris
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/200178943-7a8edb50-b4d6-4095-9e39-2b3303925701.png">
+<br/>
+
+## AllData全新定制一站式场景化大数据中台
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/200179453-bfe6b877-5e59-4239-8217-154a0953c97d.png">
+<br/>
+
+## AllData Ambari全新自定义Apache组件栈大数据中台
+<br/> 
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/202367748-4cc39063-aa62-414e-9a10-9543403d5d7c.png">
+<br/>
+
+## 大数据组件管理DOCKER FOR DATA PLATFORM
+
+### 1、配置主机服务HOST
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203997670-4b2339e5-d4ba-43ec-afb3-e454646255fd.png">
+<br/> 
+
+### 2、启动大数据集群
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203997598-a80fc4bc-1226-4d7a-9918-39f2586b4170.png">
+<br/> 
+
+### 3、YARN正常访问
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203997781-cb66da01-eddc-4576-b6e0-b107cdaa189b.png">
+<br/>
+
+### 4、HIVE正常使用
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203997829-52c8c396-1dc4-4a53-b398-c3a54685f66f.png">
+<br/>
+
+### 5、HDFS正常访问
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203998038-0cc73461-6fea-4779-b6c4-0ee293b62832.png">
+<br/>
+
+### 6、ES健康检测
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203998116-c9cf7a9a-c51e-48d3-823b-9ffef1806567.png">
+<br/>
+
+### 7、KIBANA UI访问
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203998431-e8c2a604-d666-4eef-9ea6-b8a2cc669cac.png">
+<br/>
+
+### 8、PRESTO UI访问
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203998248-bf6a4090-8943-493b-83a5-87a55d2dcc17.png">
+<br/>
+
+### 9、HBASE正常访问
+
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203998514-354d2756-0bee-4cbe-aead-d686fec61da4.png">
+<br/>
+
+### 10、FLIKN RUNTIME WEB 正常访问
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203998796-732df150-c697-41b6-a5e7-dc9c65cada4f.png">
+<br/>
+
+## 使用Docker/K8S云原生方案-控制各种组件起停
+
+>
+> 1、BUSINESS FOR ALL DATA PLATFORM 商业项目
+>
+> 2、BUSINESS FOR ALL DATA PLATFORM 计算引擎
+>
+> 3、DEVOPS FOR ALL DATA PLATFORM 运维引擎
+>
+> 4、DATA GOVERN FOR ALL DATA PLATFORM 数据治理引擎
+>
+> 5、DATA Integrate FOR ALL DATA PLATFORM 数据集成引擎
+>
+> 6、AI FOR ALL DATA PLATFORM 人工智能引擎
+>
+> 7、DATA ODS FOR ALL DATA PLATFORM 数据采集引擎
+>
+> 8、OLAP FOR ALL DATA PLATFORM OLAP查询引擎
+>
+> 9、OPTIMIZE FOR ALL DATA PLATFORM 性能优化引擎
+>
+> 10、DATABASES FOR ALL DATA PLATFORM 分布式存储引擎
+> 
+
+## Flink Table Store && Lake Storage POC
+
+### 2.1 SQL~Flink table store poc
+> 
+> set execution.checkpointing.interval=15sec;
+> 
+> CREATE CATALOG alldata_catalog WITH (
+> 
+>   'type'='table-store',
+>   
+>   'warehouse'='file:/tmp/table_store'
+>   
+> );
+> 
+> USE CATALOG alldata_catalog;
+> 
+> CREATE TABLE word_count (
+> 
+>     word STRING PRIMARY KEY NOT ENFORCED,
+>     
+>     cnt BIGINT
+>     
+> );
+> 
+> CREATE TEMPORARY TABLE word_table (
+> 
+>     word STRING
+>     
+> ) WITH (
+> 
+>     'connector' = 'datagen',
+>     
+>     'fields.word.length' = '1'
+>     
+> );
+> 
+> INSERT INTO word_count SELECT word, COUNT(*) FROM word_table GROUP BY word;
+> 
+> -- POC Test OLAP QUERY
+> 
+> SET sql-client.execution.result-mode = 'tableau';
+> 
+> RESET execution.checkpointing.interval;
+> 
+> SET execution.runtime-mode = 'batch';
+> 
+> SELECT * FROM word_count;
+> 
+> -- POC Test Stream QUERY
+> 
+> -- SET execution.runtime-mode = 'streaming';
+> 
+> -- SELECT `interval`, COUNT(*) AS interval_cnt FROM
+> 
+> --   (SELECT cnt / 10000 AS `interval` FROM word_count) GROUP BY `interval`;
+
+### 2.2 Flink Runtime Web
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203073679-f64b4655-7ea8-4c36-98ab-7b1806119224.png">
+<br/>
+
+### 2.3 Flink Batch
+> 
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203073715-e69d8378-1b37-4fea-851f-9f3e6a9d62eb.png">
+<br/>
+
+### 2.4 Flink Olap Read
+> 
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203073740-e088e842-3010-42af-bfc2-0808d5e1940f.png">
+<br/> 
+
+### 2.5 Flink Stream Read
+> 
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203073760-906f0b1c-498b-4713-931b-25a90f53e985.png">
+<br/> 
+ 
+## Dlink二开新增Flink1.16.0支持
+### 1、Dlink配置Flink Table Store相关依赖
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203467342-fd24f652-2fb5-4e4e-9b6e-23a113817b6b.png">
+<br/> 
+### 2、Dlink启动并运行成功
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203467422-a2c39226-31c6-4998-a926-71068b36de4d.png">
+<br/> 
+### 3、OLAP查询
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203467379-b498da92-218f-4f29-a977-dd17fa374ea0.png">
+<br/> 
+
+### 4、Flink1.16.0 Dlink流式读
+> 4.1 Stream Read 1
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203467499-e1541c84-f8c8-40ff-aa33-cdd35cae2932.png">
+<br/> 
+> 4.2 Stream Read 2
+<br/>
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/203467519-83fd40d5-823d-45b0-8cdd-09e0b9b09cb2.png">
+<br/>
 
 
 ## Architecture
@@ -70,7 +355,6 @@
 | [**dataAI**](https://github.com/AllDataTeam/alldata/tree/master/dataAI) | AI FOR ALL DATA PLATFORM artificial intelligence engine       | 人工智能引擎                      |
 | [**dataDevops**](https://github.com/AllDataTeam/alldata/tree/master/dataDevops) | DEVOPS FOR ALL DATA PLATFORM O&M Engine                       | 运维引擎                        |
 | [**dataGovern**](https://github.com/AllDataTeam/alldata/tree/master/dataGovern) | DATA GOVERN FOR ALL DATA PLATFORM Data Governance Engine      | 数据治理引擎                      |
-| [**dataHub**](https://github.com/AllDataTeam/alldata/tree/master/dataHub) | DATA HUB FOR ALL DATA PLATFORM Data HUB Engine                | 数据中台前端                      |
 | [**dataOds**](https://github.com/AllDataTeam/alldata/tree/master/dataOds) | DATA ODS FOR ALL DATA PLATFORM data acquisition engine        | 数据源管理平台                     |
 | [**dataOlap**](https://github.com/AllDataTeam/alldata/tree/master/dataOlap) | OLAP FOR ALL DATA PLATFORM OLAP query engine                  | 混合OLAP查询引擎                  |
 | [**dataStudio**](https://github.com/AllDataTeam/alldata/tree/master/dataStudio) | DEVELOP IDE FOR ALL DATA PLATFORM DEVELOP IDE ENGINE          | 批流一体开发IDE                   |
@@ -79,7 +363,7 @@
 | [**docs**](https://github.com/AllDataTeam/alldata/tree/master/docs) | Document                                                      | 文档                          | 
 | [**mlApps**](https://github.com/AllDataTeam/alldata/tree/master/mlApps) | MLAPPS FOR ALL DATA PLATFORM MLAPPS Engine                    | 算法市场                        | 
 | [**oneData**](https://github.com/AllDataTeam/alldata/tree/master/oneData) | MICROSERVICE FOR ALL DATA PLATFORM distributed storage engine | 微服务引擎                       |
-| [**oneHub**](https://github.com/AllDataTeam/alldata/tree/master/oneHub) | ONE HUB FOR ALL DATA PLATFORM ONE HUB Engine                  | 数据平台引擎                      |
+| [**oneHub**](https://github.com/AllDataTeam/alldata/tree/master/oneHub) | ONE HUB FOR ALL DATA PLATFORM ONE HUB Engine                  | AllData总部前后端解决方案                      |
 | [**oneLake**](https://github.com/AllDataTeam/alldata/tree/master/oneLake) | ONE LAKE FOR ALL DATA PLATFORM ONE LAKE engine                | 数据湖引擎                       |
 | [**oneShop**](https://github.com/AllDataTeam/alldata/tree/master/oneShop) | BUSINESS FOR ALL DATA PLATFORM                                | 商业项目                        |
 | [**AllData**](https://github.com/AllDataTeam/alldata)       | AllData社区项目通过二开大数据生态组件，以及大数据采集、大数据存储、大数据计算、大数据开发来建设一站式大数据平台                                | Github一站式开源大数据平台AllData社区项目 |
@@ -107,7 +391,23 @@
 <img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/188899033-948583a4-841b-4233-ad61-bbc45c936ca1.png">
 <br/>
 
+## 实时推荐系统业务流程图
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/191244864-3cffc8e3-e41e-4865-8b2b-376742f10a8e.png">
+<br/>
 
+## AllData总部前后端解决方案
+### 包括AllData前后端解决方案、多租户运维平台前后端
+### 基于`eladmin` + `tenant` 建设AllData前后端解决方案
+
+> 1、AllData前端解决方案 `oneHub/eladmin-web`
+>
+> 2、AllData后端解决方案 `oneHub/eladmin`
+>
+> 3、多租户运维平台前端 `oneHub/tenant`
+>
+> 4、多租户运维平台前端 `oneHub/tenantBack`
+
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/20246692/196594418-1ba618cb-da53-487a-951d-0715e3fc685e.jpg">
 
 ## [开源大数据平台原型图](https://modao.cc/app/HhitGZQTr954c7Ug8XBvAY#screen=sl11y8j8sne21p9)
 <br/>
